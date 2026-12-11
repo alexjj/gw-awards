@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:59:00Z",
+  "generated_at": "2026-12-11T15:59:57Z",
   "association": "GW",
   "regions": {
     "MW": {
@@ -173200,9 +173200,9 @@
             "points": 4,
             "altM": 600,
             "altFt": 1969,
-            "activationCount": 267,
-            "activationCall": "MW9KRS",
-            "activationDate": "2026-06-20T00:00:00Z",
+            "activationCount": 268,
+            "activationCall": "GW0MFR/P",
+            "activationDate": "2026-12-10T00:00:00Z",
             "gridRef1": "SN 906031",
             "gridRef2": "",
             "locator": "IO81er",
@@ -173219,6 +173219,14 @@
             "trackCount": 2
           },
           "activations": [
+            {
+              "id": 1328782,
+              "userId": 10366,
+              "activationDate": "2026-12-10T00:00:00Z",
+              "ownCallsign": "GW0MFR/P",
+              "qsos": 5,
+              "Callsign": "G0MFR"
+            },
             {
               "id": 1200088,
               "userId": 104836,
