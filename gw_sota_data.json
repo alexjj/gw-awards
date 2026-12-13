@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:16:51Z",
+  "generated_at": "2026-12-13T14:03:26Z",
   "association": "GW",
   "regions": {
     "MW": {
@@ -100242,9 +100242,9 @@
             "points": 2,
             "altM": 555,
             "altFt": 1821,
-            "activationCount": 721,
-            "activationCall": "MW9OUD/P",
-            "activationDate": "2026-12-11T00:00:00Z",
+            "activationCount": 723,
+            "activationCall": "GW7WKX",
+            "activationDate": "2026-12-12T00:00:00Z",
             "gridRef1": "SJ 161626",
             "gridRef2": "",
             "locator": "IO83id",
@@ -100261,6 +100261,22 @@
             "trackCount": 4
           },
           "activations": [
+            {
+              "id": 1329264,
+              "userId": 47116,
+              "activationDate": "2026-12-12T00:00:00Z",
+              "ownCallsign": "MW5NIC",
+              "qsos": 7,
+              "Callsign": "M5NIC"
+            },
+            {
+              "id": 1329266,
+              "userId": 10943,
+              "activationDate": "2026-12-12T00:00:00Z",
+              "ownCallsign": "GW7WKX",
+              "qsos": 15,
+              "Callsign": "G7WKX"
+            },
             {
               "id": 1328888,
               "userId": 100819,
@@ -112553,9 +112569,9 @@
             "points": 2,
             "altM": 511,
             "altFt": 1676,
-            "activationCount": 716,
-            "activationCall": "MW9OUD/P",
-            "activationDate": "2026-12-11T00:00:00Z",
+            "activationCount": 718,
+            "activationCall": "GW7WKX",
+            "activationDate": "2026-12-12T00:00:00Z",
             "gridRef1": "SJ 164600",
             "gridRef2": "",
             "locator": "IO83jd",
@@ -112572,6 +112588,22 @@
             "trackCount": 5
           },
           "activations": [
+            {
+              "id": 1329265,
+              "userId": 47116,
+              "activationDate": "2026-12-12T00:00:00Z",
+              "ownCallsign": "MW5NIC",
+              "qsos": 7,
+              "Callsign": "M5NIC"
+            },
+            {
+              "id": 1329267,
+              "userId": 10943,
+              "activationDate": "2026-12-12T00:00:00Z",
+              "ownCallsign": "GW7WKX",
+              "qsos": 5,
+              "Callsign": "G7WKX"
+            },
             {
               "id": 1328900,
               "userId": 100819,
