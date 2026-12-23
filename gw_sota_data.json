@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:15:10Z",
+  "generated_at": "2026-12-23T06:50:08Z",
   "association": "GW",
   "regions": {
     "MW": {
@@ -62129,9 +62129,9 @@
             "points": 6,
             "altM": 770,
             "altFt": 2526,
-            "activationCount": 92,
-            "activationCall": "GW4TJC/P",
-            "activationDate": "2026-09-28T00:00:00Z",
+            "activationCount": 93,
+            "activationCall": "MW7DBF/P",
+            "activationDate": "2026-12-22T00:00:00Z",
             "gridRef1": "SH 658448",
             "gridRef2": "",
             "locator": "IO72xx",
@@ -62148,6 +62148,14 @@
             "trackCount": 4
           },
           "activations": [
+            {
+              "id": 1331615,
+              "userId": 52283,
+              "activationDate": "2026-12-22T00:00:00Z",
+              "ownCallsign": "MW7DBF/P",
+              "qsos": 7,
+              "Callsign": "MW7DBF"
+            },
             {
               "id": 1303434,
               "userId": 6023,
@@ -100338,9 +100346,9 @@
             "points": 2,
             "altM": 555,
             "altFt": 1821,
-            "activationCount": 724,
-            "activationCall": "M7LLW",
-            "activationDate": "2026-12-16T00:00:00Z",
+            "activationCount": 725,
+            "activationCall": "GW5JFJ/P",
+            "activationDate": "2026-12-22T00:00:00Z",
             "gridRef1": "SJ 161626",
             "gridRef2": "",
             "locator": "IO83id",
@@ -100357,6 +100365,14 @@
             "trackCount": 4
           },
           "activations": [
+            {
+              "id": 1331605,
+              "userId": 91596,
+              "activationDate": "2026-12-22T00:00:00Z",
+              "ownCallsign": "GW5JFJ/P",
+              "qsos": 10,
+              "Callsign": "G5JFJ"
+            },
             {
               "id": 1329763,
               "userId": 104396,
@@ -112705,9 +112721,9 @@
             "points": 2,
             "altM": 511,
             "altFt": 1676,
-            "activationCount": 718,
-            "activationCall": "GW7WKX",
-            "activationDate": "2026-12-12T00:00:00Z",
+            "activationCount": 719,
+            "activationCall": "GW5JFJ/P",
+            "activationDate": "2026-12-22T00:00:00Z",
             "gridRef1": "SJ 164600",
             "gridRef2": "",
             "locator": "IO83jd",
@@ -112724,6 +112740,14 @@
             "trackCount": 5
           },
           "activations": [
+            {
+              "id": 1331606,
+              "userId": 91596,
+              "activationDate": "2026-12-22T00:00:00Z",
+              "ownCallsign": "GW5JFJ/P",
+              "qsos": 14,
+              "Callsign": "G5JFJ"
+            },
             {
               "id": 1329265,
               "userId": 47116,
@@ -120991,9 +121015,9 @@
             "points": 1,
             "altM": 440,
             "altFt": 1442,
-            "activationCount": 324,
-            "activationCall": "MW0IDX",
-            "activationDate": "2026-11-07T00:00:00Z",
+            "activationCount": 325,
+            "activationCall": "GW5JFJ/P",
+            "activationDate": "2026-12-22T00:00:00Z",
             "gridRef1": "SJ 127678",
             "gridRef2": "",
             "locator": "IO83ie",
@@ -121010,6 +121034,14 @@
             "trackCount": 3
           },
           "activations": [
+            {
+              "id": 1331607,
+              "userId": 91596,
+              "activationDate": "2026-12-22T00:00:00Z",
+              "ownCallsign": "GW5JFJ/P",
+              "qsos": 7,
+              "Callsign": "G5JFJ"
+            },
             {
               "id": 1318776,
               "userId": 53,
@@ -129679,9 +129711,9 @@
             "points": 1,
             "altM": 330,
             "altFt": 1083,
-            "activationCount": 292,
-            "activationCall": "2W0JWA/P",
-            "activationDate": "2026-11-01T00:00:00Z",
+            "activationCount": 293,
+            "activationCall": "GW5JFJ/P",
+            "activationDate": "2026-12-22T00:00:00Z",
             "gridRef1": "SJ 294568",
             "gridRef2": "",
             "locator": "IO83lc",
@@ -129698,6 +129730,14 @@
             "trackCount": 1
           },
           "activations": [
+            {
+              "id": 1331608,
+              "userId": 91596,
+              "activationDate": "2026-12-22T00:00:00Z",
+              "ownCallsign": "GW5JFJ/P",
+              "qsos": 9,
+              "Callsign": "G5JFJ"
+            },
             {
               "id": 1317684,
               "userId": 7013,
