@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:55:49Z",
+  "generated_at": "2026-12-27T06:47:47Z",
   "association": "GW",
   "regions": {
     "MW": {
@@ -159570,9 +159570,9 @@
             "points": 6,
             "altM": 769,
             "altFt": 2524,
-            "activationCount": 276,
-            "activationCall": "GW0OER/P",
-            "activationDate": "2026-12-11T00:00:00Z",
+            "activationCount": 277,
+            "activationCall": "GW4MAT",
+            "activationDate": "2026-12-26T00:00:00Z",
             "gridRef1": "SO 062206",
             "gridRef2": "",
             "locator": "IO81hv",
@@ -159589,6 +159589,14 @@
             "trackCount": 3
           },
           "activations": [
+            {
+              "id": 1332605,
+              "userId": 78065,
+              "activationDate": "2026-12-26T00:00:00Z",
+              "ownCallsign": "GW4MAT",
+              "qsos": 5,
+              "Callsign": "GW4MAT"
+            },
             {
               "id": 1328848,
               "userId": 47554,
@@ -191298,9 +191306,9 @@
             "points": 1,
             "altM": 393,
             "altFt": 1288,
-            "activationCount": 130,
-            "activationCall": "MW0OVW/P",
-            "activationDate": "2026-10-18T00:00:00Z",
+            "activationCount": 131,
+            "activationCall": "GW4MAT",
+            "activationDate": "2026-12-26T00:00:00Z",
             "gridRef1": "SO 126243",
             "gridRef2": "",
             "locator": "IO81iv",
@@ -191317,6 +191325,14 @@
             "trackCount": 3
           },
           "activations": [
+            {
+              "id": 1332607,
+              "userId": 78065,
+              "activationDate": "2026-12-26T00:00:00Z",
+              "ownCallsign": "GW4MAT",
+              "qsos": 13,
+              "Callsign": "GW4MAT"
+            },
             {
               "id": 1313550,
               "userId": 11851,
