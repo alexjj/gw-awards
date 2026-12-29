@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:39:41Z",
+  "generated_at": "2026-12-29T07:51:25Z",
   "association": "GW",
   "regions": {
     "MW": {
@@ -8253,9 +8253,9 @@
             "points": 2,
             "altM": 547,
             "altFt": 1795,
-            "activationCount": 194,
-            "activationCall": "MW6BWA/P",
-            "activationDate": "2026-11-14T00:00:00Z",
+            "activationCount": 196,
+            "activationCall": "GW4HQB/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SO 176767",
             "gridRef2": "",
             "locator": "IO82jj",
@@ -8272,6 +8272,22 @@
             "trackCount": 3
           },
           "activations": [
+            {
+              "id": 1333134,
+              "userId": 13011,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW0OVW/P",
+              "qsos": 11,
+              "Callsign": "M0OVW"
+            },
+            {
+              "id": 1333153,
+              "userId": 11851,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 10,
+              "Callsign": "G4HQB"
+            },
             {
               "id": 1320392,
               "userId": 2771,
@@ -12801,9 +12817,9 @@
             "points": 2,
             "altM": 514,
             "altFt": 1685,
-            "activationCount": 505,
-            "activationCall": "MW0PJE/P",
-            "activationDate": "2026-12-13T00:00:00Z",
+            "activationCount": 506,
+            "activationCall": "MW0HGY/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SO 306969",
             "gridRef2": "",
             "locator": "IO82ln",
@@ -12820,6 +12836,14 @@
             "trackCount": 2
           },
           "activations": [
+            {
+              "id": 1333174,
+              "userId": 729,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW0HGY/P",
+              "qsos": 12,
+              "Callsign": "M0HGY"
+            },
             {
               "id": 1329343,
               "userId": 50555,
@@ -60968,9 +60992,9 @@
             "points": 6,
             "altM": 779,
             "altFt": 2556,
-            "activationCount": 152,
-            "activationCall": "MW1TJM/P",
-            "activationDate": "2026-11-16T00:00:00Z",
+            "activationCount": 153,
+            "activationCall": "MW9OUD/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SH 836194",
             "gridRef2": "",
             "locator": "IO82ds",
@@ -60987,6 +61011,14 @@
             "trackCount": 3
           },
           "activations": [
+            {
+              "id": 1333163,
+              "userId": 100819,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW9OUD/P",
+              "qsos": 21,
+              "Callsign": "M9OUD"
+            },
             {
               "id": 1320760,
               "userId": 103031,
@@ -82909,504 +82941,7 @@
             "tagCount": 0,
             "trackCount": 2
           },
-          "activations": [
-            {
-              "id": 1311424,
-              "userId": 52283,
-              "activationDate": "2026-10-10T00:00:00Z",
-              "ownCallsign": "MW7DBF/P",
-              "qsos": 5,
-              "Callsign": "MW7DBF"
-            },
-            {
-              "id": 1239171,
-              "userId": 7173,
-              "activationDate": "2026-08-08T00:00:00Z",
-              "ownCallsign": "GW2HFR/P",
-              "qsos": 10,
-              "Callsign": "GW2HFR"
-            },
-            {
-              "id": 1197371,
-              "userId": 6896,
-              "activationDate": "2026-06-08T00:00:00Z",
-              "ownCallsign": "MW0PDV/P",
-              "qsos": 7,
-              "Callsign": "MW0PDV"
-            },
-            {
-              "id": 1190905,
-              "userId": 8211,
-              "activationDate": "2026-05-09T00:00:00Z",
-              "ownCallsign": "GW7HEM/P",
-              "qsos": 2,
-              "Callsign": "G7HEM"
-            },
-            {
-              "id": 1181504,
-              "userId": 91596,
-              "activationDate": "2026-04-06T00:00:00Z",
-              "ownCallsign": "GW5JFJ/P",
-              "qsos": 8,
-              "Callsign": "G5JFJ"
-            },
-            {
-              "id": 1181060,
-              "userId": 1507,
-              "activationDate": "2026-04-05T00:00:00Z",
-              "ownCallsign": "MW0VFC/P",
-              "qsos": 8,
-              "Callsign": "M0VFC"
-            },
-            {
-              "id": 1128598,
-              "userId": 466,
-              "activationDate": "2025-09-26T00:00:00Z",
-              "ownCallsign": "MW0CBC/P",
-              "qsos": 31,
-              "Callsign": "MW0CBC"
-            },
-            {
-              "id": 1091858,
-              "userId": 6896,
-              "activationDate": "2025-06-02T00:00:00Z",
-              "ownCallsign": "MW0PDV/P",
-              "qsos": 9,
-              "Callsign": "MW0PDV"
-            },
-            {
-              "id": 1085619,
-              "userId": 52230,
-              "activationDate": "2025-05-11T00:00:00Z",
-              "ownCallsign": "MW0KXN/P",
-              "qsos": 23,
-              "Callsign": "MW0KXN"
-            },
-            {
-              "id": 1084546,
-              "userId": 52283,
-              "activationDate": "2025-05-10T00:00:00Z",
-              "ownCallsign": "MW7DBF/P",
-              "qsos": 11,
-              "Callsign": "MW7DBF"
-            },
-            {
-              "id": 917352,
-              "userId": 60735,
-              "activationDate": "2024-03-06T00:00:00Z",
-              "ownCallsign": "MW0MZM/P",
-              "qsos": 4,
-              "Callsign": "MW0MZM"
-            },
-            {
-              "id": 843925,
-              "userId": 49271,
-              "activationDate": "2023-08-13T00:00:00Z",
-              "ownCallsign": "GW4BML/P",
-              "qsos": 11,
-              "Callsign": "GW4BML"
-            },
-            {
-              "id": 771326,
-              "userId": 1126,
-              "activationDate": "2023-03-22T00:00:00Z",
-              "ownCallsign": "MW3TMX/P",
-              "qsos": 28,
-              "Callsign": "M3TMX"
-            },
-            {
-              "id": 730693,
-              "userId": 34683,
-              "activationDate": "2022-07-17T00:00:00Z",
-              "ownCallsign": "MW0RPK/P",
-              "qsos": 15,
-              "Callsign": "M0RPK"
-            },
-            {
-              "id": 666720,
-              "userId": 50555,
-              "activationDate": "2022-07-16T00:00:00Z",
-              "ownCallsign": "MW0PJE/P",
-              "qsos": 24,
-              "Callsign": "MW0PJE"
-            },
-            {
-              "id": 725503,
-              "userId": 44855,
-              "activationDate": "2022-06-20T00:00:00Z",
-              "ownCallsign": "MW0GWG/P",
-              "qsos": 8,
-              "Callsign": "MW0GWG"
-            },
-            {
-              "id": 659504,
-              "userId": 11574,
-              "activationDate": "2022-06-19T00:00:00Z",
-              "ownCallsign": "MQ0RWX/P",
-              "qsos": 7,
-              "Callsign": "M0RWX"
-            },
-            {
-              "id": 608529,
-              "userId": 49271,
-              "activationDate": "2022-03-05T00:00:00Z",
-              "ownCallsign": "GW4BML/P",
-              "qsos": 12,
-              "Callsign": "GW4BML"
-            },
-            {
-              "id": 549373,
-              "userId": 2771,
-              "activationDate": "2021-07-08T00:00:00Z",
-              "ownCallsign": "MW0JLA/P",
-              "qsos": 14,
-              "Callsign": "M0JLA"
-            },
-            {
-              "id": 557716,
-              "userId": 3192,
-              "activationDate": "2021-07-08T00:00:00Z",
-              "ownCallsign": "MW6BWA/P",
-              "qsos": 18,
-              "Callsign": "M6BWA"
-            },
-            {
-              "id": 546343,
-              "userId": 8211,
-              "activationDate": "2021-06-26T00:00:00Z",
-              "ownCallsign": "GW7HEM/P",
-              "qsos": 5,
-              "Callsign": "G7HEM"
-            },
-            {
-              "id": 405167,
-              "userId": 34925,
-              "activationDate": "2020-01-10T00:00:00Z",
-              "ownCallsign": "MW7JAB",
-              "qsos": 4,
-              "Callsign": "2W0JZB"
-            },
-            {
-              "id": 359171,
-              "userId": 729,
-              "activationDate": "2019-06-06T00:00:00Z",
-              "ownCallsign": "MW0HGY/P",
-              "qsos": 25,
-              "Callsign": "M0HGY"
-            },
-            {
-              "id": 362676,
-              "userId": 69,
-              "activationDate": "2019-06-06T00:00:00Z",
-              "ownCallsign": "MW1EYP/P",
-              "qsos": 36,
-              "Callsign": "M1EYP"
-            },
-            {
-              "id": 342187,
-              "userId": 9041,
-              "activationDate": "2019-02-11T00:00:00Z",
-              "ownCallsign": "GW0WPO/P",
-              "qsos": 35,
-              "Callsign": "G0WPO"
-            },
-            {
-              "id": 318746,
-              "userId": 8211,
-              "activationDate": "2018-09-29T00:00:00Z",
-              "ownCallsign": "GW7HEM/P",
-              "qsos": 4,
-              "Callsign": "G7HEM"
-            },
-            {
-              "id": 318058,
-              "userId": 6023,
-              "activationDate": "2018-09-24T00:00:00Z",
-              "ownCallsign": "GW4TJC/P",
-              "qsos": 32,
-              "Callsign": "GW4TJC"
-            },
-            {
-              "id": 271686,
-              "userId": 7173,
-              "activationDate": "2017-08-19T00:00:00Z",
-              "ownCallsign": "GW2HFR/P",
-              "qsos": 23,
-              "Callsign": "GW2HFR"
-            },
-            {
-              "id": 229666,
-              "userId": 7658,
-              "activationDate": "2016-10-07T00:00:00Z",
-              "ownCallsign": "GW4TQE/P",
-              "qsos": 9,
-              "Callsign": "G4TQE"
-            },
-            {
-              "id": 187970,
-              "userId": 5626,
-              "activationDate": "2015-08-15T00:00:00Z",
-              "ownCallsign": "GW4VPX/P",
-              "qsos": 69,
-              "Callsign": "GW4VPX"
-            },
-            {
-              "id": 178949,
-              "userId": 3504,
-              "activationDate": "2015-05-25T00:00:00Z",
-              "ownCallsign": "MW0WML/P",
-              "qsos": 8,
-              "Callsign": "MW0WML"
-            },
-            {
-              "id": 178939,
-              "userId": 7173,
-              "activationDate": "2015-05-24T00:00:00Z",
-              "ownCallsign": "GW2HFR/P",
-              "qsos": 7,
-              "Callsign": "GW2HFR"
-            },
-            {
-              "id": 150196,
-              "userId": 2771,
-              "activationDate": "2014-06-23T00:00:00Z",
-              "ownCallsign": "MW0JLA/P",
-              "qsos": 14,
-              "Callsign": "M0JLA"
-            },
-            {
-              "id": 150549,
-              "userId": 3192,
-              "activationDate": "2014-06-23T00:00:00Z",
-              "ownCallsign": "MW6BWA/P",
-              "qsos": 10,
-              "Callsign": "M6BWA"
-            },
-            {
-              "id": 139294,
-              "userId": 4588,
-              "activationDate": "2014-03-08T00:00:00Z",
-              "ownCallsign": "MW6GWR/P",
-              "qsos": 44,
-              "Callsign": "MW6GWR"
-            },
-            {
-              "id": 783407,
-              "userId": 1166,
-              "activationDate": "2013-06-10T00:00:00Z",
-              "ownCallsign": "GW0HIO/P",
-              "qsos": 10,
-              "Callsign": "G0HIO"
-            },
-            {
-              "id": 107121,
-              "userId": 3114,
-              "activationDate": "2013-02-09T00:00:00Z",
-              "ownCallsign": "MW0IML/P",
-              "qsos": 26,
-              "Callsign": "M0IML"
-            },
-            {
-              "id": 107167,
-              "userId": 4588,
-              "activationDate": "2013-02-09T00:00:00Z",
-              "ownCallsign": "MW6GWR/P",
-              "qsos": 35,
-              "Callsign": "MW6GWR"
-            },
-            {
-              "id": 107255,
-              "userId": 2784,
-              "activationDate": "2013-02-09T00:00:00Z",
-              "ownCallsign": "2W0XYL/P",
-              "qsos": 9,
-              "Callsign": "2E0XYL"
-            },
-            {
-              "id": 102019,
-              "userId": 2438,
-              "activationDate": "2012-10-20T00:00:00Z",
-              "ownCallsign": "GW4WSB/P",
-              "qsos": 5,
-              "Callsign": "anon22082801"
-            },
-            {
-              "id": 83593,
-              "userId": 3114,
-              "activationDate": "2012-01-21T00:00:00Z",
-              "ownCallsign": "2W0LYD/P",
-              "qsos": 9,
-              "Callsign": "M0IML"
-            },
-            {
-              "id": 82411,
-              "userId": 3114,
-              "activationDate": "2011-12-29T00:00:00Z",
-              "ownCallsign": "2W0LYD/P",
-              "qsos": 7,
-              "Callsign": "M0IML"
-            },
-            {
-              "id": 70353,
-              "userId": 3114,
-              "activationDate": "2011-05-11T00:00:00Z",
-              "ownCallsign": "MW6BDV/P",
-              "qsos": 9,
-              "Callsign": "M0IML"
-            },
-            {
-              "id": 78818,
-              "userId": 159,
-              "activationDate": "2011-05-01T00:00:00Z",
-              "ownCallsign": "GW4BVE/P",
-              "qsos": 23,
-              "Callsign": "GW4BVE"
-            },
-            {
-              "id": 69909,
-              "userId": 1234,
-              "activationDate": "2011-05-01T00:00:00Z",
-              "ownCallsign": "GR6WRW/P",
-              "qsos": 21,
-              "Callsign": "G6WRW"
-            },
-            {
-              "id": 66925,
-              "userId": 1570,
-              "activationDate": "2011-03-12T00:00:00Z",
-              "ownCallsign": "GW0EWN/P",
-              "qsos": 7,
-              "Callsign": "G0EWN"
-            },
-            {
-              "id": 54760,
-              "userId": 892,
-              "activationDate": "2010-05-01T00:00:00Z",
-              "ownCallsign": "MW3ZCB/P",
-              "qsos": 13,
-              "Callsign": "M3ZCB"
-            },
-            {
-              "id": 54771,
-              "userId": 116,
-              "activationDate": "2010-05-01T00:00:00Z",
-              "ownCallsign": "MW1MAJ/P",
-              "qsos": 30,
-              "Callsign": "M1MAJ"
-            },
-            {
-              "id": 52582,
-              "userId": 57,
-              "activationDate": "2010-03-21T00:00:00Z",
-              "ownCallsign": "GW3CWI/P",
-              "qsos": 9,
-              "Callsign": "G3CWI"
-            },
-            {
-              "id": 51789,
-              "userId": 854,
-              "activationDate": "2010-02-20T00:00:00Z",
-              "ownCallsign": "GW4OIG/P",
-              "qsos": 21,
-              "Callsign": "G4OIG"
-            },
-            {
-              "id": 44762,
-              "userId": 760,
-              "activationDate": "2009-07-04T00:00:00Z",
-              "ownCallsign": "GW4MD/P",
-              "qsos": 5,
-              "Callsign": "G4MD"
-            },
-            {
-              "id": 48824,
-              "userId": 159,
-              "activationDate": "2008-11-25T00:00:00Z",
-              "ownCallsign": "GW4BVE/P",
-              "qsos": 33,
-              "Callsign": "GW4BVE"
-            },
-            {
-              "id": 38476,
-              "userId": 79,
-              "activationDate": "2008-11-25T00:00:00Z",
-              "ownCallsign": "MW0COP/P",
-              "qsos": 8,
-              "Callsign": "M0COP"
-            },
-            {
-              "id": 25925,
-              "userId": 147,
-              "activationDate": "2007-11-02T00:00:00Z",
-              "ownCallsign": "GW1INK/P",
-              "qsos": 42,
-              "Callsign": "G1INK"
-            },
-            {
-              "id": 21343,
-              "userId": 771,
-              "activationDate": "2007-06-17T00:00:00Z",
-              "ownCallsign": "GW4ERP/P",
-              "qsos": 18,
-              "Callsign": "G4ERP"
-            },
-            {
-              "id": 21355,
-              "userId": 849,
-              "activationDate": "2007-06-17T00:00:00Z",
-              "ownCallsign": "GW3RMD/P",
-              "qsos": 8,
-              "Callsign": "G3RMD"
-            },
-            {
-              "id": 18559,
-              "userId": 843,
-              "activationDate": "2007-03-07T00:00:00Z",
-              "ownCallsign": "GW8OGI",
-              "qsos": 40,
-              "Callsign": "GW8OGI"
-            },
-            {
-              "id": 13625,
-              "userId": 159,
-              "activationDate": "2006-06-07T00:00:00Z",
-              "ownCallsign": "GW4BVE/P",
-              "qsos": 25,
-              "Callsign": "GW4BVE"
-            },
-            {
-              "id": 10243,
-              "userId": 280,
-              "activationDate": "2005-12-04T00:00:00Z",
-              "ownCallsign": "GW0VMW",
-              "qsos": 7,
-              "Callsign": "GW0VMW"
-            },
-            {
-              "id": 10255,
-              "userId": 53,
-              "activationDate": "2005-12-04T00:00:00Z",
-              "ownCallsign": "MW0IDX",
-              "qsos": 16,
-              "Callsign": "MW0IDX"
-            },
-            {
-              "id": 5923,
-              "userId": 253,
-              "activationDate": "2005-01-30T00:00:00Z",
-              "ownCallsign": "GW0TQM/P",
-              "qsos": 16,
-              "Callsign": "GW0TQM"
-            },
-            {
-              "id": 1937,
-              "userId": 78,
-              "activationDate": "2003-09-09T00:00:00Z",
-              "ownCallsign": "MW0YLS/P",
-              "qsos": 7,
-              "Callsign": "MW0YLS"
-            }
-          ]
+          "activations": []
         },
         "GW/NW-038": {
           "summit": {
@@ -85966,9 +85501,9 @@
             "points": 4,
             "altM": 610,
             "altFt": 2001,
-            "activationCount": 399,
-            "activationCall": "GW4TJC/P",
-            "activationDate": "2026-12-11T00:00:00Z",
+            "activationCount": 400,
+            "activationCall": "MW1HAX/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SH 729726",
             "gridRef2": "",
             "locator": "IO83bf",
@@ -85985,6 +85520,14 @@
             "trackCount": 2
           },
           "activations": [
+            {
+              "id": 1333145,
+              "userId": 16722,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 9,
+              "Callsign": "M1HAX"
+            },
             {
               "id": 1331515,
               "userId": 6023,
@@ -118626,9 +118169,9 @@
             "points": 1,
             "altM": 468,
             "altFt": 1536,
-            "activationCount": 59,
-            "activationCall": "MW0OVW/P",
-            "activationDate": "2026-10-16T00:00:00Z",
+            "activationCount": 60,
+            "activationCall": "GW4ZHI/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SH 804099",
             "gridRef2": "",
             "locator": "IO82cq",
@@ -118645,6 +118188,14 @@
             "trackCount": 1
           },
           "activations": [
+            {
+              "id": 1333068,
+              "userId": 2417,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "GW4ZHI/P",
+              "qsos": 4,
+              "Callsign": "GW4ZHI"
+            },
             {
               "id": 1312898,
               "userId": 11851,
@@ -154864,9 +154415,9 @@
             "points": 8,
             "altM": 811,
             "altFt": 2661,
-            "activationCount": 306,
-            "activationCall": "GW4WDZ",
-            "activationDate": "2026-10-05T00:00:00Z",
+            "activationCount": 307,
+            "activationCall": "MW1TJM/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SO 215299",
             "gridRef2": "",
             "locator": "IO81kx",
@@ -154883,6 +154434,14 @@
             "trackCount": 6
           },
           "activations": [
+            {
+              "id": 1333172,
+              "userId": 103031,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW1TJM/P",
+              "qsos": 20,
+              "Callsign": "M1TJM"
+            },
             {
               "id": 1310351,
               "userId": 101803,
@@ -170871,9 +170430,9 @@
             "points": 4,
             "altM": 609,
             "altFt": 1998,
-            "activationCount": 344,
-            "activationCall": "GW5OLD/P",
-            "activationDate": "2026-12-27T00:00:00Z",
+            "activationCount": 345,
+            "activationCall": "MW1TJM/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SO 165292",
             "gridRef2": "",
             "locator": "IO81jw",
@@ -170890,6 +170449,14 @@
             "trackCount": 3
           },
           "activations": [
+            {
+              "id": 1333158,
+              "userId": 103031,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW1TJM/P",
+              "qsos": 9,
+              "Callsign": "M1TJM"
+            },
             {
               "id": 1332809,
               "userId": 94617,
@@ -175857,9 +175424,9 @@
             "points": 2,
             "altM": 596,
             "altFt": 1955,
-            "activationCount": 289,
-            "activationCall": "GW4MAT",
-            "activationDate": "2026-12-20T00:00:00Z",
+            "activationCount": 290,
+            "activationCall": "GW0OER/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SO 272187",
             "gridRef2": "",
             "locator": "IO81lu",
@@ -175875,7 +175442,2328 @@
             "tagCount": 0,
             "trackCount": 3
           },
-          "activations": []
+          "activations": [
+            {
+              "id": 1333110,
+              "userId": 47554,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "GW0OER/P",
+              "qsos": 6,
+              "Callsign": "G0OER"
+            },
+            {
+              "id": 1330311,
+              "userId": 78065,
+              "activationDate": "2026-12-20T00:00:00Z",
+              "ownCallsign": "GW4MAT",
+              "qsos": 7,
+              "Callsign": "GW4MAT"
+            },
+            {
+              "id": 1316151,
+              "userId": 103786,
+              "activationDate": "2026-10-25T00:00:00Z",
+              "ownCallsign": "MW9SAW",
+              "qsos": 7,
+              "Callsign": "MW1SAW"
+            },
+            {
+              "id": 1301286,
+              "userId": 101803,
+              "activationDate": "2026-09-22T00:00:00Z",
+              "ownCallsign": "G4WDZ",
+              "qsos": 23,
+              "Callsign": "G4WDZ"
+            },
+            {
+              "id": 1278928,
+              "userId": 104836,
+              "activationDate": "2026-09-05T00:00:00Z",
+              "ownCallsign": "MW9KRS/P",
+              "qsos": 35,
+              "Callsign": "MW9KRS"
+            },
+            {
+              "id": 1184615,
+              "userId": 45668,
+              "activationDate": "2026-04-19T00:00:00Z",
+              "ownCallsign": "MW/N0IPA",
+              "qsos": 14,
+              "Callsign": "N0IPA"
+            },
+            {
+              "id": 1181447,
+              "userId": 116,
+              "activationDate": "2026-03-11T00:00:00Z",
+              "ownCallsign": "MW1MAJ/P",
+              "qsos": 19,
+              "Callsign": "M1MAJ"
+            },
+            {
+              "id": 1181458,
+              "userId": 892,
+              "activationDate": "2026-03-11T00:00:00Z",
+              "ownCallsign": "MW3ZCB/P",
+              "qsos": 35,
+              "Callsign": "M3ZCB"
+            },
+            {
+              "id": 1173069,
+              "userId": 60700,
+              "activationDate": "2026-03-08T00:00:00Z",
+              "ownCallsign": "MW0KEC",
+              "qsos": 23,
+              "Callsign": "MW0KEC"
+            },
+            {
+              "id": 1172587,
+              "userId": 91596,
+              "activationDate": "2026-03-07T00:00:00Z",
+              "ownCallsign": "GW5JFJ/P",
+              "qsos": 6,
+              "Callsign": "G5JFJ"
+            },
+            {
+              "id": 1173566,
+              "userId": 2771,
+              "activationDate": "2026-03-05T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 7,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 1174624,
+              "userId": 3192,
+              "activationDate": "2026-03-05T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 17,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 1171713,
+              "userId": 11851,
+              "activationDate": "2026-03-03T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 6,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 1169407,
+              "userId": 466,
+              "activationDate": "2026-02-24T00:00:00Z",
+              "ownCallsign": "MW0CBC/P",
+              "qsos": 24,
+              "Callsign": "MW0CBC"
+            },
+            {
+              "id": 1168296,
+              "userId": 11574,
+              "activationDate": "2026-02-14T00:00:00Z",
+              "ownCallsign": "MW0RWX/P",
+              "qsos": 8,
+              "Callsign": "M0RWX"
+            },
+            {
+              "id": 1163910,
+              "userId": 94617,
+              "activationDate": "2026-02-01T00:00:00Z",
+              "ownCallsign": "GW5OLD/P",
+              "qsos": 13,
+              "Callsign": "G5OLD"
+            },
+            {
+              "id": 1161174,
+              "userId": 45322,
+              "activationDate": "2026-01-18T00:00:00Z",
+              "ownCallsign": "MW0TKF/P",
+              "qsos": 5,
+              "Callsign": "M0TKF"
+            },
+            {
+              "id": 1156792,
+              "userId": 16722,
+              "activationDate": "2026-01-04T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 14,
+              "Callsign": "M1HAX"
+            },
+            {
+              "id": 1156390,
+              "userId": 103031,
+              "activationDate": "2026-01-03T00:00:00Z",
+              "ownCallsign": "MW9TQM/P",
+              "qsos": 6,
+              "Callsign": "M1TJM"
+            },
+            {
+              "id": 1155186,
+              "userId": 11574,
+              "activationDate": "2025-12-31T00:00:00Z",
+              "ownCallsign": "MW0RWX/P",
+              "qsos": 5,
+              "Callsign": "M0RWX"
+            },
+            {
+              "id": 1149962,
+              "userId": 57768,
+              "activationDate": "2025-12-13T00:00:00Z",
+              "ownCallsign": "GW4EUK/P",
+              "qsos": 1,
+              "Callsign": "G4EUK"
+            },
+            {
+              "id": 1139351,
+              "userId": 10366,
+              "activationDate": "2025-11-06T00:00:00Z",
+              "ownCallsign": "GW0MFR/P",
+              "qsos": 4,
+              "Callsign": "G0MFR"
+            },
+            {
+              "id": 1128275,
+              "userId": 101678,
+              "activationDate": "2025-09-25T00:00:00Z",
+              "ownCallsign": "GW4FKA/P",
+              "qsos": 11,
+              "Callsign": "G4FKA"
+            },
+            {
+              "id": 1128298,
+              "userId": 8576,
+              "activationDate": "2025-09-25T00:00:00Z",
+              "ownCallsign": "GW4NAQ/P",
+              "qsos": 48,
+              "Callsign": "G4NAQ"
+            },
+            {
+              "id": 1128301,
+              "userId": 47554,
+              "activationDate": "2025-09-25T00:00:00Z",
+              "ownCallsign": "GW0OER/P",
+              "qsos": 11,
+              "Callsign": "G0OER"
+            },
+            {
+              "id": 1065680,
+              "userId": 57768,
+              "activationDate": "2025-03-24T00:00:00Z",
+              "ownCallsign": "GW4EUK/P",
+              "qsos": 15,
+              "Callsign": "G4EUK"
+            },
+            {
+              "id": 1063147,
+              "userId": 10899,
+              "activationDate": "2025-03-10T00:00:00Z",
+              "ownCallsign": "MW5OTA/P",
+              "qsos": 8,
+              "Callsign": "M5OTA"
+            },
+            {
+              "id": 1052288,
+              "userId": 45741,
+              "activationDate": "2025-02-18T00:00:00Z",
+              "ownCallsign": "MW5RJC/P",
+              "qsos": 8,
+              "Callsign": "M5RJC"
+            },
+            {
+              "id": 1046199,
+              "userId": 60735,
+              "activationDate": "2025-02-03T00:00:00Z",
+              "ownCallsign": "MW0MZM/P",
+              "qsos": 7,
+              "Callsign": "MW0MZM"
+            },
+            {
+              "id": 1047963,
+              "userId": 3192,
+              "activationDate": "2025-01-22T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 16,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 1042577,
+              "userId": 2771,
+              "activationDate": "2025-01-22T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 35,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 1062420,
+              "userId": 16722,
+              "activationDate": "2025-01-18T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 15,
+              "Callsign": "M1HAX"
+            },
+            {
+              "id": 1037517,
+              "userId": 466,
+              "activationDate": "2025-01-13T00:00:00Z",
+              "ownCallsign": "MW0CBC/P",
+              "qsos": 21,
+              "Callsign": "MW0CBC"
+            },
+            {
+              "id": 1037247,
+              "userId": 46487,
+              "activationDate": "2025-01-12T00:00:00Z",
+              "ownCallsign": "MW0JSB/P",
+              "qsos": 4,
+              "Callsign": "M0JSB"
+            },
+            {
+              "id": 1037670,
+              "userId": 10566,
+              "activationDate": "2025-01-11T00:00:00Z",
+              "ownCallsign": "MW1CJE",
+              "qsos": 8,
+              "Callsign": "M1CJE"
+            },
+            {
+              "id": 1029394,
+              "userId": 52230,
+              "activationDate": "2024-12-27T00:00:00Z",
+              "ownCallsign": "MW0KXN/P",
+              "qsos": 18,
+              "Callsign": "MW0KXN"
+            },
+            {
+              "id": 1014417,
+              "userId": 2771,
+              "activationDate": "2024-12-04T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 41,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 1002818,
+              "userId": 57768,
+              "activationDate": "2024-11-01T00:00:00Z",
+              "ownCallsign": "GW4EUK/P",
+              "qsos": 17,
+              "Callsign": "G4EUK"
+            },
+            {
+              "id": 996637,
+              "userId": 95020,
+              "activationDate": "2024-10-26T00:00:00Z",
+              "ownCallsign": "GW5JDA/P",
+              "qsos": 8,
+              "Callsign": "G5JDA"
+            },
+            {
+              "id": 924205,
+              "userId": 1189,
+              "activationDate": "2024-04-05T00:00:00Z",
+              "ownCallsign": "GW4WTF/P",
+              "qsos": 4,
+              "Callsign": "G4WTF"
+            },
+            {
+              "id": 919565,
+              "userId": 49271,
+              "activationDate": "2024-03-15T00:00:00Z",
+              "ownCallsign": "GW4BML/P",
+              "qsos": 28,
+              "Callsign": "GW4BML"
+            },
+            {
+              "id": 919956,
+              "userId": 116,
+              "activationDate": "2024-03-04T00:00:00Z",
+              "ownCallsign": "MW1MAJ/P",
+              "qsos": 7,
+              "Callsign": "M1MAJ"
+            },
+            {
+              "id": 919973,
+              "userId": 892,
+              "activationDate": "2024-03-04T00:00:00Z",
+              "ownCallsign": "MW3ZCB/P",
+              "qsos": 10,
+              "Callsign": "M3ZCB"
+            },
+            {
+              "id": 918230,
+              "userId": 3192,
+              "activationDate": "2024-02-29T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 24,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 915095,
+              "userId": 78065,
+              "activationDate": "2024-02-25T00:00:00Z",
+              "ownCallsign": "MW0KAX/P",
+              "qsos": 23,
+              "Callsign": "GW4MAT"
+            },
+            {
+              "id": 909885,
+              "userId": 466,
+              "activationDate": "2024-02-19T00:00:00Z",
+              "ownCallsign": "MW0CBC/P",
+              "qsos": 30,
+              "Callsign": "MW0CBC"
+            },
+            {
+              "id": 906214,
+              "userId": 10566,
+              "activationDate": "2024-02-10T00:00:00Z",
+              "ownCallsign": "MW1CJE",
+              "qsos": 16,
+              "Callsign": "M1CJE"
+            },
+            {
+              "id": 902268,
+              "userId": 16722,
+              "activationDate": "2024-01-28T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 11,
+              "Callsign": "M1HAX"
+            },
+            {
+              "id": 902327,
+              "userId": 95137,
+              "activationDate": "2024-01-28T00:00:00Z",
+              "ownCallsign": "MW7FFW/P",
+              "qsos": 4,
+              "Callsign": "M7FFW"
+            },
+            {
+              "id": 901780,
+              "userId": 94617,
+              "activationDate": "2024-01-27T00:00:00Z",
+              "ownCallsign": "MW7TSU/P",
+              "qsos": 16,
+              "Callsign": "G5OLD"
+            },
+            {
+              "id": 901875,
+              "userId": 11851,
+              "activationDate": "2024-01-26T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 4,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 901760,
+              "userId": 13011,
+              "activationDate": "2024-01-26T00:00:00Z",
+              "ownCallsign": "MW0OVW/P",
+              "qsos": 5,
+              "Callsign": "M0OVW"
+            },
+            {
+              "id": 901392,
+              "userId": 45741,
+              "activationDate": "2024-01-19T00:00:00Z",
+              "ownCallsign": "MW5RJC/P",
+              "qsos": 11,
+              "Callsign": "M5RJC"
+            },
+            {
+              "id": 896755,
+              "userId": 11574,
+              "activationDate": "2024-01-12T00:00:00Z",
+              "ownCallsign": "MW0RWX/P",
+              "qsos": 14,
+              "Callsign": "M0RWX"
+            },
+            {
+              "id": 895577,
+              "userId": 2167,
+              "activationDate": "2024-01-08T00:00:00Z",
+              "ownCallsign": "GW6OVD/P",
+              "qsos": 6,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 903413,
+              "userId": 9371,
+              "activationDate": "2024-01-08T00:00:00Z",
+              "ownCallsign": "2W0IWM",
+              "qsos": 5,
+              "Callsign": "2W0IWM"
+            },
+            {
+              "id": 885962,
+              "userId": 78065,
+              "activationDate": "2023-12-30T00:00:00Z",
+              "ownCallsign": "MW0KAX/P",
+              "qsos": 13,
+              "Callsign": "GW4MAT"
+            },
+            {
+              "id": 810722,
+              "userId": 47205,
+              "activationDate": "2023-05-25T00:00:00Z",
+              "ownCallsign": "MW/HB9HCS/P",
+              "qsos": 13,
+              "Callsign": "HB9HCS"
+            },
+            {
+              "id": 768763,
+              "userId": 10566,
+              "activationDate": "2023-03-15T00:00:00Z",
+              "ownCallsign": "MW1CJE",
+              "qsos": 6,
+              "Callsign": "M1CJE"
+            },
+            {
+              "id": 770766,
+              "userId": 2167,
+              "activationDate": "2023-03-04T00:00:00Z",
+              "ownCallsign": "GW6OVD",
+              "qsos": 13,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 772293,
+              "userId": 9371,
+              "activationDate": "2023-03-04T00:00:00Z",
+              "ownCallsign": "2W0IWM/P",
+              "qsos": 11,
+              "Callsign": "2W0IWM"
+            },
+            {
+              "id": 755637,
+              "userId": 46487,
+              "activationDate": "2023-02-17T00:00:00Z",
+              "ownCallsign": "MW0JSB/P",
+              "qsos": 8,
+              "Callsign": "M0JSB"
+            },
+            {
+              "id": 752871,
+              "userId": 49271,
+              "activationDate": "2023-02-13T00:00:00Z",
+              "ownCallsign": "GW4BML/P",
+              "qsos": 33,
+              "Callsign": "GW4BML"
+            },
+            {
+              "id": 746398,
+              "userId": 52230,
+              "activationDate": "2023-01-29T00:00:00Z",
+              "ownCallsign": "MW0KXN/P",
+              "qsos": 22,
+              "Callsign": "MW0KXN"
+            },
+            {
+              "id": 746491,
+              "userId": 65594,
+              "activationDate": "2023-01-29T00:00:00Z",
+              "ownCallsign": "MW0SAW/P",
+              "qsos": 24,
+              "Callsign": "GW5SAW"
+            },
+            {
+              "id": 742191,
+              "userId": 2771,
+              "activationDate": "2023-01-17T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 23,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 758518,
+              "userId": 3192,
+              "activationDate": "2023-01-17T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 17,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 738264,
+              "userId": 11574,
+              "activationDate": "2023-01-15T00:00:00Z",
+              "ownCallsign": "MW0RWX/P",
+              "qsos": 10,
+              "Callsign": "M0RWX"
+            },
+            {
+              "id": 737262,
+              "userId": 45741,
+              "activationDate": "2023-01-09T00:00:00Z",
+              "ownCallsign": "MW5RJC/P",
+              "qsos": 6,
+              "Callsign": "M5RJC"
+            },
+            {
+              "id": 1065397,
+              "userId": 16722,
+              "activationDate": "2023-01-07T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 11,
+              "Callsign": "M1HAX"
+            },
+            {
+              "id": 738147,
+              "userId": 2167,
+              "activationDate": "2022-12-04T00:00:00Z",
+              "ownCallsign": "GW6OVD",
+              "qsos": 11,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 727021,
+              "userId": 9371,
+              "activationDate": "2022-12-04T00:00:00Z",
+              "ownCallsign": "2W0IWM/P",
+              "qsos": 11,
+              "Callsign": "2W0IWM"
+            },
+            {
+              "id": 716195,
+              "userId": 46487,
+              "activationDate": "2022-10-29T00:00:00Z",
+              "ownCallsign": "MW0JSB/P",
+              "qsos": 6,
+              "Callsign": "M0JSB"
+            },
+            {
+              "id": 612410,
+              "userId": 3606,
+              "activationDate": "2022-03-14T00:00:00Z",
+              "ownCallsign": "MW0GQC/P",
+              "qsos": 26,
+              "Callsign": "M0GQC"
+            },
+            {
+              "id": 615749,
+              "userId": 44855,
+              "activationDate": "2022-03-14T00:00:00Z",
+              "ownCallsign": "MW0GWG/P",
+              "qsos": 9,
+              "Callsign": "MW0GWG"
+            },
+            {
+              "id": 611745,
+              "userId": 49271,
+              "activationDate": "2022-03-12T00:00:00Z",
+              "ownCallsign": "GW4BML/P",
+              "qsos": 13,
+              "Callsign": "GW4BML"
+            },
+            {
+              "id": 610219,
+              "userId": 5626,
+              "activationDate": "2022-03-10T00:00:00Z",
+              "ownCallsign": "GW4VPX/P",
+              "qsos": 11,
+              "Callsign": "GW4VPX"
+            },
+            {
+              "id": 603242,
+              "userId": 2417,
+              "activationDate": "2022-02-11T00:00:00Z",
+              "ownCallsign": "GW4ZHI/P",
+              "qsos": 4,
+              "Callsign": "GW4ZHI"
+            },
+            {
+              "id": 602602,
+              "userId": 1845,
+              "activationDate": "2022-02-07T00:00:00Z",
+              "ownCallsign": "GW4AZS/P",
+              "qsos": 18,
+              "Callsign": "G4AZS"
+            },
+            {
+              "id": 603199,
+              "userId": 10566,
+              "activationDate": "2022-02-06T00:00:00Z",
+              "ownCallsign": "MW1CJE",
+              "qsos": 20,
+              "Callsign": "M1CJE"
+            },
+            {
+              "id": 598797,
+              "userId": 60735,
+              "activationDate": "2022-01-28T00:00:00Z",
+              "ownCallsign": "MW0MZM",
+              "qsos": 8,
+              "Callsign": "MW0MZM"
+            },
+            {
+              "id": 597968,
+              "userId": 13011,
+              "activationDate": "2022-01-23T00:00:00Z",
+              "ownCallsign": "MW0OVW/P",
+              "qsos": 4,
+              "Callsign": "M0OVW"
+            },
+            {
+              "id": 597970,
+              "userId": 11851,
+              "activationDate": "2022-01-23T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 7,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 595877,
+              "userId": 11574,
+              "activationDate": "2022-01-14T00:00:00Z",
+              "ownCallsign": "MW0RWX/P",
+              "qsos": 8,
+              "Callsign": "M0RWX"
+            },
+            {
+              "id": 598611,
+              "userId": 3192,
+              "activationDate": "2022-01-10T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 21,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 595611,
+              "userId": 2771,
+              "activationDate": "2022-01-10T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 10,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 1065417,
+              "userId": 16722,
+              "activationDate": "2022-01-09T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 7,
+              "Callsign": "M1HAX"
+            },
+            {
+              "id": 591513,
+              "userId": 45741,
+              "activationDate": "2022-01-01T00:00:00Z",
+              "ownCallsign": "MW5RJC/P",
+              "qsos": 12,
+              "Callsign": "M5RJC"
+            },
+            {
+              "id": 618047,
+              "userId": 2438,
+              "activationDate": "2021-12-21T00:00:00Z",
+              "ownCallsign": "GW4WSB/P",
+              "qsos": 35,
+              "Callsign": "anon22082801"
+            },
+            {
+              "id": 584583,
+              "userId": 45741,
+              "activationDate": "2021-11-28T00:00:00Z",
+              "ownCallsign": "MW5RJC/P",
+              "qsos": 2,
+              "Callsign": "M5RJC"
+            },
+            {
+              "id": 583827,
+              "userId": 52230,
+              "activationDate": "2021-11-22T00:00:00Z",
+              "ownCallsign": "MW0KXN/P",
+              "qsos": 61,
+              "Callsign": "MW0KXN"
+            },
+            {
+              "id": 581712,
+              "userId": 9041,
+              "activationDate": "2021-11-13T00:00:00Z",
+              "ownCallsign": "GW0WPO/P",
+              "qsos": 24,
+              "Callsign": "G0WPO"
+            },
+            {
+              "id": 580592,
+              "userId": 50555,
+              "activationDate": "2021-11-09T00:00:00Z",
+              "ownCallsign": "MW0PJE/P",
+              "qsos": 10,
+              "Callsign": "MW0PJE"
+            },
+            {
+              "id": 574359,
+              "userId": 11851,
+              "activationDate": "2021-10-12T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 8,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 569168,
+              "userId": 11574,
+              "activationDate": "2021-09-19T00:00:00Z",
+              "ownCallsign": "MW0RWX/P",
+              "qsos": 7,
+              "Callsign": "M0RWX"
+            },
+            {
+              "id": 1065208,
+              "userId": 16722,
+              "activationDate": "2021-09-19T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 4,
+              "Callsign": "M1HAX"
+            },
+            {
+              "id": 567794,
+              "userId": 45741,
+              "activationDate": "2021-09-16T00:00:00Z",
+              "ownCallsign": "MW5RJC/P",
+              "qsos": 14,
+              "Callsign": "M5RJC"
+            },
+            {
+              "id": 555257,
+              "userId": 3504,
+              "activationDate": "2021-07-30T00:00:00Z",
+              "ownCallsign": "MW0WML/P",
+              "qsos": 5,
+              "Callsign": "MW0WML"
+            },
+            {
+              "id": 549356,
+              "userId": 1524,
+              "activationDate": "2021-07-08T00:00:00Z",
+              "ownCallsign": "GW3RDQ/P",
+              "qsos": 17,
+              "Callsign": "G3RDQ"
+            },
+            {
+              "id": 562516,
+              "userId": 9371,
+              "activationDate": "2021-06-29T00:00:00Z",
+              "ownCallsign": "2W0IWM/P",
+              "qsos": 11,
+              "Callsign": "2W0IWM"
+            },
+            {
+              "id": 547664,
+              "userId": 2167,
+              "activationDate": "2021-06-29T00:00:00Z",
+              "ownCallsign": "GW6OVD",
+              "qsos": 12,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 530823,
+              "userId": 2771,
+              "activationDate": "2021-05-07T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 8,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 535809,
+              "userId": 3192,
+              "activationDate": "2021-05-07T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 13,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 527418,
+              "userId": 1234,
+              "activationDate": "2021-04-23T00:00:00Z",
+              "ownCallsign": "GW6WRW/P",
+              "qsos": 56,
+              "Callsign": "G6WRW"
+            },
+            {
+              "id": 479021,
+              "userId": 9371,
+              "activationDate": "2020-12-15T00:00:00Z",
+              "ownCallsign": "2W0IWM/P",
+              "qsos": 18,
+              "Callsign": "2W0IWM"
+            },
+            {
+              "id": 479022,
+              "userId": 2167,
+              "activationDate": "2020-12-15T00:00:00Z",
+              "ownCallsign": "GW6OVD",
+              "qsos": 23,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 453787,
+              "userId": 1126,
+              "activationDate": "2020-09-12T00:00:00Z",
+              "ownCallsign": "MW3TMX/P",
+              "qsos": 24,
+              "Callsign": "M3TMX"
+            },
+            {
+              "id": 435185,
+              "userId": 2771,
+              "activationDate": "2020-07-06T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 11,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 435248,
+              "userId": 3192,
+              "activationDate": "2020-07-06T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 11,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 537883,
+              "userId": 2864,
+              "activationDate": "2020-03-13T00:00:00Z",
+              "ownCallsign": "MW0VCM/P",
+              "qsos": 8,
+              "Callsign": "M0VCM"
+            },
+            {
+              "id": 420997,
+              "userId": 11851,
+              "activationDate": "2020-03-11T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 6,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 424507,
+              "userId": 7927,
+              "activationDate": "2020-03-07T00:00:00Z",
+              "ownCallsign": "MW0JCQ/P",
+              "qsos": 4,
+              "Callsign": "M0JCQ"
+            },
+            {
+              "id": 1065214,
+              "userId": 16722,
+              "activationDate": "2020-02-02T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 11,
+              "Callsign": "M1HAX"
+            },
+            {
+              "id": 409972,
+              "userId": 19335,
+              "activationDate": "2020-01-25T00:00:00Z",
+              "ownCallsign": "M0WYP/P",
+              "qsos": 6,
+              "Callsign": "M0WYP"
+            },
+            {
+              "id": 406544,
+              "userId": 10566,
+              "activationDate": "2020-01-12T00:00:00Z",
+              "ownCallsign": "MW1CJE",
+              "qsos": 7,
+              "Callsign": "M1CJE"
+            },
+            {
+              "id": 406259,
+              "userId": 8164,
+              "activationDate": "2020-01-11T00:00:00Z",
+              "ownCallsign": "M0JEA",
+              "qsos": 4,
+              "Callsign": "M0JEA"
+            },
+            {
+              "id": 408134,
+              "userId": 3192,
+              "activationDate": "2020-01-08T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 18,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 405188,
+              "userId": 2771,
+              "activationDate": "2020-01-08T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 19,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 401166,
+              "userId": 9371,
+              "activationDate": "2019-12-18T00:00:00Z",
+              "ownCallsign": "2W0IWM/P",
+              "qsos": 11,
+              "Callsign": "2W0IWM"
+            },
+            {
+              "id": 476030,
+              "userId": 2167,
+              "activationDate": "2019-12-18T00:00:00Z",
+              "ownCallsign": "GW6OVD",
+              "qsos": 11,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 401142,
+              "userId": 11851,
+              "activationDate": "2019-12-17T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 7,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 383012,
+              "userId": 16908,
+              "activationDate": "2019-08-24T00:00:00Z",
+              "ownCallsign": "2W0FGX/P",
+              "qsos": 13,
+              "Callsign": "2E0FGX"
+            },
+            {
+              "id": 376789,
+              "userId": 8573,
+              "activationDate": "2019-08-16T00:00:00Z",
+              "ownCallsign": "MW0SDV/P",
+              "qsos": 6,
+              "Callsign": "M0SDV"
+            },
+            {
+              "id": 345693,
+              "userId": 11851,
+              "activationDate": "2019-03-19T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 8,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 346267,
+              "userId": 892,
+              "activationDate": "2019-03-12T00:00:00Z",
+              "ownCallsign": "MW3ZCB/P",
+              "qsos": 5,
+              "Callsign": "M3ZCB"
+            },
+            {
+              "id": 346279,
+              "userId": 116,
+              "activationDate": "2019-03-12T00:00:00Z",
+              "ownCallsign": "MW1MAJ/P",
+              "qsos": 5,
+              "Callsign": "M1MAJ"
+            },
+            {
+              "id": 344895,
+              "userId": 1845,
+              "activationDate": "2019-03-11T00:00:00Z",
+              "ownCallsign": "GW4AZS/P",
+              "qsos": 6,
+              "Callsign": "G4AZS"
+            },
+            {
+              "id": 343805,
+              "userId": 13011,
+              "activationDate": "2019-02-28T00:00:00Z",
+              "ownCallsign": "MW6OVW/P",
+              "qsos": 4,
+              "Callsign": "M0OVW"
+            },
+            {
+              "id": 340540,
+              "userId": 5626,
+              "activationDate": "2019-01-24T00:00:00Z",
+              "ownCallsign": "GW4VPX/P",
+              "qsos": 23,
+              "Callsign": "GW4VPX"
+            },
+            {
+              "id": 347568,
+              "userId": 3192,
+              "activationDate": "2019-01-21T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 14,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 340361,
+              "userId": 2771,
+              "activationDate": "2019-01-21T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 14,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 338685,
+              "userId": 10566,
+              "activationDate": "2019-01-13T00:00:00Z",
+              "ownCallsign": "MW1CJE",
+              "qsos": 8,
+              "Callsign": "M1CJE"
+            },
+            {
+              "id": 1065127,
+              "userId": 16722,
+              "activationDate": "2019-01-13T00:00:00Z",
+              "ownCallsign": "MW1HAX/P",
+              "qsos": 4,
+              "Callsign": "M1HAX"
+            },
+            {
+              "id": 337444,
+              "userId": 12890,
+              "activationDate": "2019-01-11T00:00:00Z",
+              "ownCallsign": "2W0RYR/P",
+              "qsos": 7,
+              "Callsign": "2E0RYR"
+            },
+            {
+              "id": 335134,
+              "userId": 7965,
+              "activationDate": "2018-12-22T00:00:00Z",
+              "ownCallsign": "MW0XOT/P",
+              "qsos": 13,
+              "Callsign": "MW0XOT"
+            },
+            {
+              "id": 314803,
+              "userId": 1524,
+              "activationDate": "2018-09-02T00:00:00Z",
+              "ownCallsign": "GW3RDQ/P",
+              "qsos": 20,
+              "Callsign": "G3RDQ"
+            },
+            {
+              "id": 314335,
+              "userId": 7658,
+              "activationDate": "2018-08-31T00:00:00Z",
+              "ownCallsign": "GW4TQE/P",
+              "qsos": 8,
+              "Callsign": "G4TQE"
+            },
+            {
+              "id": 310586,
+              "userId": 2167,
+              "activationDate": "2018-08-16T00:00:00Z",
+              "ownCallsign": "GW6OVD/P",
+              "qsos": 16,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 300817,
+              "userId": 7927,
+              "activationDate": "2018-06-23T00:00:00Z",
+              "ownCallsign": "MW0JCQ/P",
+              "qsos": 8,
+              "Callsign": "M0JCQ"
+            },
+            {
+              "id": 295528,
+              "userId": 11851,
+              "activationDate": "2018-05-28T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 4,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 289410,
+              "userId": 1126,
+              "activationDate": "2018-04-21T00:00:00Z",
+              "ownCallsign": "MW3TMX/P",
+              "qsos": 15,
+              "Callsign": "M3TMX"
+            },
+            {
+              "id": 283814,
+              "userId": 5626,
+              "activationDate": "2018-03-13T00:00:00Z",
+              "ownCallsign": "GW4VPX/P",
+              "qsos": 35,
+              "Callsign": "GW4VPX"
+            },
+            {
+              "id": 283436,
+              "userId": 12211,
+              "activationDate": "2018-03-10T00:00:00Z",
+              "ownCallsign": "M0SER/P",
+              "qsos": 12,
+              "Callsign": "M0SER"
+            },
+            {
+              "id": 283439,
+              "userId": 12384,
+              "activationDate": "2018-03-10T00:00:00Z",
+              "ownCallsign": "GW0KPH/P",
+              "qsos": 13,
+              "Callsign": "G0KPH"
+            },
+            {
+              "id": 283713,
+              "userId": 3114,
+              "activationDate": "2018-03-09T00:00:00Z",
+              "ownCallsign": "M0IML/P",
+              "qsos": 22,
+              "Callsign": "M0IML"
+            },
+            {
+              "id": 283312,
+              "userId": 2771,
+              "activationDate": "2018-03-07T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 20,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 280296,
+              "userId": 10566,
+              "activationDate": "2018-02-10T00:00:00Z",
+              "ownCallsign": "MW1CJE",
+              "qsos": 8,
+              "Callsign": "M1CJE"
+            },
+            {
+              "id": 277975,
+              "userId": 3192,
+              "activationDate": "2018-01-10T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 26,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 271906,
+              "userId": 11851,
+              "activationDate": "2017-12-15T00:00:00Z",
+              "ownCallsign": "GW4HQB/P",
+              "qsos": 5,
+              "Callsign": "G4HQB"
+            },
+            {
+              "id": 251662,
+              "userId": 1524,
+              "activationDate": "2017-06-07T00:00:00Z",
+              "ownCallsign": "GW3RDQ/P",
+              "qsos": 8,
+              "Callsign": "G3RDQ"
+            },
+            {
+              "id": 250818,
+              "userId": 5626,
+              "activationDate": "2017-06-03T00:00:00Z",
+              "ownCallsign": "GW4VPX/P",
+              "qsos": 7,
+              "Callsign": "GW4VPX"
+            },
+            {
+              "id": 250959,
+              "userId": 8439,
+              "activationDate": "2017-06-03T00:00:00Z",
+              "ownCallsign": "MW6VAR/P",
+              "qsos": 8,
+              "Callsign": "M6VAR"
+            },
+            {
+              "id": 283706,
+              "userId": 3114,
+              "activationDate": "2017-05-13T00:00:00Z",
+              "ownCallsign": "MW0IML/P",
+              "qsos": 23,
+              "Callsign": "M0IML"
+            },
+            {
+              "id": 245510,
+              "userId": 8164,
+              "activationDate": "2017-04-17T00:00:00Z",
+              "ownCallsign": "MW0JEA/P",
+              "qsos": 4,
+              "Callsign": "M0JEA"
+            },
+            {
+              "id": 242306,
+              "userId": 4439,
+              "activationDate": "2017-03-09T00:00:00Z",
+              "ownCallsign": "GW4ISJ/P",
+              "qsos": 13,
+              "Callsign": "G4ISJ"
+            },
+            {
+              "id": 241399,
+              "userId": 1845,
+              "activationDate": "2017-03-06T00:00:00Z",
+              "ownCallsign": "GW4AZS/P",
+              "qsos": 9,
+              "Callsign": "G4AZS"
+            },
+            {
+              "id": 237847,
+              "userId": 7965,
+              "activationDate": "2017-01-18T00:00:00Z",
+              "ownCallsign": "MW0XOT/P",
+              "qsos": 23,
+              "Callsign": "MW0XOT"
+            },
+            {
+              "id": 241572,
+              "userId": 3192,
+              "activationDate": "2017-01-05T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 23,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 237291,
+              "userId": 2771,
+              "activationDate": "2017-01-05T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 16,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 237162,
+              "userId": 2438,
+              "activationDate": "2017-01-04T00:00:00Z",
+              "ownCallsign": "GW4WSB/P",
+              "qsos": 6,
+              "Callsign": "anon22082801"
+            },
+            {
+              "id": 236896,
+              "userId": 2438,
+              "activationDate": "2016-12-22T00:00:00Z",
+              "ownCallsign": "GW4WSB/P",
+              "qsos": 11,
+              "Callsign": "anon22082801"
+            },
+            {
+              "id": 235162,
+              "userId": 8211,
+              "activationDate": "2016-12-17T00:00:00Z",
+              "ownCallsign": "GW7HEM/P",
+              "qsos": 7,
+              "Callsign": "G7HEM"
+            },
+            {
+              "id": 228329,
+              "userId": 1507,
+              "activationDate": "2016-09-25T00:00:00Z",
+              "ownCallsign": "MW0VFC/P",
+              "qsos": 6,
+              "Callsign": "M0VFC"
+            },
+            {
+              "id": 220427,
+              "userId": 2729,
+              "activationDate": "2016-07-21T00:00:00Z",
+              "ownCallsign": "MW/ON4TA/P",
+              "qsos": 5,
+              "Callsign": "EI9KP"
+            },
+            {
+              "id": 215593,
+              "userId": 1175,
+              "activationDate": "2016-06-06T00:00:00Z",
+              "ownCallsign": "GW4CFS/P",
+              "qsos": 17,
+              "Callsign": "G4CFS"
+            },
+            {
+              "id": 215125,
+              "userId": 8564,
+              "activationDate": "2016-06-01T00:00:00Z",
+              "ownCallsign": "GW1PCR/P",
+              "qsos": 5,
+              "Callsign": "G1PCR"
+            },
+            {
+              "id": 214124,
+              "userId": 8460,
+              "activationDate": "2016-05-23T00:00:00Z",
+              "ownCallsign": "GW6PJZ/P",
+              "qsos": 4,
+              "Callsign": "G6PJZ"
+            },
+            {
+              "id": 207843,
+              "userId": 5626,
+              "activationDate": "2016-03-14T00:00:00Z",
+              "ownCallsign": "GW4VPX/P",
+              "qsos": 44,
+              "Callsign": "GW4VPX"
+            },
+            {
+              "id": 208897,
+              "userId": 3192,
+              "activationDate": "2016-03-10T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 22,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 207413,
+              "userId": 2771,
+              "activationDate": "2016-03-10T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 13,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 206089,
+              "userId": 4439,
+              "activationDate": "2016-02-23T00:00:00Z",
+              "ownCallsign": "GW4ISJ/P",
+              "qsos": 34,
+              "Callsign": "G4ISJ"
+            },
+            {
+              "id": 205976,
+              "userId": 2167,
+              "activationDate": "2016-02-22T00:00:00Z",
+              "ownCallsign": "GW6OVD/P",
+              "qsos": 8,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 205695,
+              "userId": 7965,
+              "activationDate": "2016-02-18T00:00:00Z",
+              "ownCallsign": "MW0XOT/P",
+              "qsos": 18,
+              "Callsign": "MW0XOT"
+            },
+            {
+              "id": 205697,
+              "userId": 4458,
+              "activationDate": "2016-02-18T00:00:00Z",
+              "ownCallsign": "MW0PJJ/P",
+              "qsos": 8,
+              "Callsign": "MW0PJJ"
+            },
+            {
+              "id": 206799,
+              "userId": 9371,
+              "activationDate": "2016-02-18T00:00:00Z",
+              "ownCallsign": "2W0IWM",
+              "qsos": 6,
+              "Callsign": "2W0IWM"
+            },
+            {
+              "id": 203360,
+              "userId": 1125,
+              "activationDate": "2016-01-23T00:00:00Z",
+              "ownCallsign": "MW0ECX/P",
+              "qsos": 9,
+              "Callsign": "MW0ECX"
+            },
+            {
+              "id": 199954,
+              "userId": 7965,
+              "activationDate": "2015-12-16T00:00:00Z",
+              "ownCallsign": "MW0XOT/P",
+              "qsos": 13,
+              "Callsign": "MW0XOT"
+            },
+            {
+              "id": 188306,
+              "userId": 5493,
+              "activationDate": "2015-08-17T00:00:00Z",
+              "ownCallsign": "2W0NON/P",
+              "qsos": 7,
+              "Callsign": "M0PYG"
+            },
+            {
+              "id": 188356,
+              "userId": 540,
+              "activationDate": "2015-08-17T00:00:00Z",
+              "ownCallsign": "GW4OBK/P",
+              "qsos": 10,
+              "Callsign": "G4OBK"
+            },
+            {
+              "id": 181412,
+              "userId": 3114,
+              "activationDate": "2015-06-15T00:00:00Z",
+              "ownCallsign": "MW0IML/P",
+              "qsos": 24,
+              "Callsign": "M0IML"
+            },
+            {
+              "id": 177064,
+              "userId": 5626,
+              "activationDate": "2015-05-07T00:00:00Z",
+              "ownCallsign": "GW4VPX/P",
+              "qsos": 15,
+              "Callsign": "GW4VPX"
+            },
+            {
+              "id": 172860,
+              "userId": 7427,
+              "activationDate": "2015-03-21T00:00:00Z",
+              "ownCallsign": "M6GDI",
+              "qsos": 5,
+              "Callsign": "M6GDI"
+            },
+            {
+              "id": 171696,
+              "userId": 7927,
+              "activationDate": "2015-03-07T00:00:00Z",
+              "ownCallsign": "MW0JCQ/P",
+              "qsos": 4,
+              "Callsign": "M0JCQ"
+            },
+            {
+              "id": 170474,
+              "userId": 4439,
+              "activationDate": "2015-02-17T00:00:00Z",
+              "ownCallsign": "GW4ISJ/P",
+              "qsos": 38,
+              "Callsign": "G4ISJ"
+            },
+            {
+              "id": 169563,
+              "userId": 1125,
+              "activationDate": "2015-02-08T00:00:00Z",
+              "ownCallsign": "MW0ECX/P",
+              "qsos": 6,
+              "Callsign": "MW0ECX"
+            },
+            {
+              "id": 169448,
+              "userId": 4458,
+              "activationDate": "2015-02-07T00:00:00Z",
+              "ownCallsign": "MW0PJJ/P",
+              "qsos": 18,
+              "Callsign": "MW0PJJ"
+            },
+            {
+              "id": 169467,
+              "userId": 2167,
+              "activationDate": "2015-02-07T00:00:00Z",
+              "ownCallsign": "GW6OVD/P",
+              "qsos": 27,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 170829,
+              "userId": 3192,
+              "activationDate": "2015-01-27T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 11,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 168869,
+              "userId": 2771,
+              "activationDate": "2015-01-27T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 36,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 167950,
+              "userId": 2438,
+              "activationDate": "2015-01-10T00:00:00Z",
+              "ownCallsign": "GW4WSB/P",
+              "qsos": 8,
+              "Callsign": "anon22082801"
+            },
+            {
+              "id": 167945,
+              "userId": 2438,
+              "activationDate": "2014-12-28T00:00:00Z",
+              "ownCallsign": "GW4WSB/P",
+              "qsos": 26,
+              "Callsign": "anon22082801"
+            },
+            {
+              "id": 162260,
+              "userId": 227,
+              "activationDate": "2014-09-26T00:00:00Z",
+              "ownCallsign": "GW8ADD/P",
+              "qsos": 9,
+              "Callsign": "G8ADD"
+            },
+            {
+              "id": 154547,
+              "userId": 5626,
+              "activationDate": "2014-08-09T00:00:00Z",
+              "ownCallsign": "GW4VPX/P",
+              "qsos": 24,
+              "Callsign": "GW4VPX"
+            },
+            {
+              "id": 808924,
+              "userId": 1166,
+              "activationDate": "2014-07-29T00:00:00Z",
+              "ownCallsign": "GW0HIO/P",
+              "qsos": 10,
+              "Callsign": "G0HIO"
+            },
+            {
+              "id": 147333,
+              "userId": 4599,
+              "activationDate": "2014-05-27T00:00:00Z",
+              "ownCallsign": "GW8YDC/M",
+              "qsos": 7,
+              "Callsign": "G8YDC"
+            },
+            {
+              "id": 147464,
+              "userId": 3994,
+              "activationDate": "2014-05-26T00:00:00Z",
+              "ownCallsign": "GW7LAS/P",
+              "qsos": 9,
+              "Callsign": "G7LAS"
+            },
+            {
+              "id": 146834,
+              "userId": 968,
+              "activationDate": "2014-05-18T00:00:00Z",
+              "ownCallsign": "GW0LGS/P",
+              "qsos": 50,
+              "Callsign": "G0LGS"
+            },
+            {
+              "id": 140705,
+              "userId": 1234,
+              "activationDate": "2014-03-16T00:00:00Z",
+              "ownCallsign": "GW6WRW/P",
+              "qsos": 85,
+              "Callsign": "G6WRW"
+            },
+            {
+              "id": 890402,
+              "userId": 1563,
+              "activationDate": "2014-03-16T00:00:00Z",
+              "ownCallsign": "MW0YHB/P",
+              "qsos": 24,
+              "Callsign": "M0YHB"
+            },
+            {
+              "id": 141146,
+              "userId": 2771,
+              "activationDate": "2014-03-15T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 7,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 140246,
+              "userId": 3192,
+              "activationDate": "2014-03-15T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 20,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 139771,
+              "userId": 4475,
+              "activationDate": "2014-03-08T00:00:00Z",
+              "ownCallsign": "GW7RKC/P",
+              "qsos": 12,
+              "Callsign": "GW7RKC"
+            },
+            {
+              "id": 140226,
+              "userId": 4458,
+              "activationDate": "2014-03-08T00:00:00Z",
+              "ownCallsign": "MW0PJJ/P",
+              "qsos": 16,
+              "Callsign": "MW0PJJ"
+            },
+            {
+              "id": 138591,
+              "userId": 2167,
+              "activationDate": "2014-02-26T00:00:00Z",
+              "ownCallsign": "GW6OVD/P",
+              "qsos": 30,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 137793,
+              "userId": 4439,
+              "activationDate": "2014-02-19T00:00:00Z",
+              "ownCallsign": "GW4ISJ/P",
+              "qsos": 30,
+              "Callsign": "G4ISJ"
+            },
+            {
+              "id": 135596,
+              "userId": 2646,
+              "activationDate": "2014-01-19T00:00:00Z",
+              "ownCallsign": "MW0TTE/P",
+              "qsos": 17,
+              "Callsign": "M0TTE"
+            },
+            {
+              "id": 135597,
+              "userId": 2704,
+              "activationDate": "2014-01-19T00:00:00Z",
+              "ownCallsign": "2W0RGE/P",
+              "qsos": 6,
+              "Callsign": "2E0RGE"
+            },
+            {
+              "id": 132581,
+              "userId": 3175,
+              "activationDate": "2013-12-11T00:00:00Z",
+              "ownCallsign": "GW4AFI/P",
+              "qsos": 40,
+              "Callsign": "G4AFI"
+            },
+            {
+              "id": 127455,
+              "userId": 3114,
+              "activationDate": "2013-10-01T00:00:00Z",
+              "ownCallsign": "MW0IML/P",
+              "qsos": 27,
+              "Callsign": "M0IML"
+            },
+            {
+              "id": 124351,
+              "userId": 6436,
+              "activationDate": "2013-09-01T00:00:00Z",
+              "ownCallsign": "MW0WYB/P",
+              "qsos": 4,
+              "Callsign": "M0WYB"
+            },
+            {
+              "id": 119509,
+              "userId": 571,
+              "activationDate": "2013-07-19T00:00:00Z",
+              "ownCallsign": "GV3TJE/P",
+              "qsos": 11,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 115223,
+              "userId": 4588,
+              "activationDate": "2013-06-05T00:00:00Z",
+              "ownCallsign": "MW6GWR/P",
+              "qsos": 20,
+              "Callsign": "MW6GWR"
+            },
+            {
+              "id": 109072,
+              "userId": 4439,
+              "activationDate": "2013-03-13T00:00:00Z",
+              "ownCallsign": "GW4ISJ/P",
+              "qsos": 16,
+              "Callsign": "G4ISJ"
+            },
+            {
+              "id": 107186,
+              "userId": 1159,
+              "activationDate": "2013-02-10T00:00:00Z",
+              "ownCallsign": "2W0BTR/P",
+              "qsos": 14,
+              "Callsign": "2E0BTR"
+            },
+            {
+              "id": 107199,
+              "userId": 4458,
+              "activationDate": "2013-02-09T00:00:00Z",
+              "ownCallsign": "MW0PJJ/P",
+              "qsos": 11,
+              "Callsign": "MW0PJJ"
+            },
+            {
+              "id": 107538,
+              "userId": 2167,
+              "activationDate": "2013-02-09T00:00:00Z",
+              "ownCallsign": "GW6OVD/P",
+              "qsos": 13,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 107765,
+              "userId": 4475,
+              "activationDate": "2013-02-09T00:00:00Z",
+              "ownCallsign": "GW7RKC/P",
+              "qsos": 12,
+              "Callsign": "GW7RKC"
+            },
+            {
+              "id": 106118,
+              "userId": 2771,
+              "activationDate": "2013-01-15T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 4,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 106204,
+              "userId": 3192,
+              "activationDate": "2013-01-15T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 12,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 86824,
+              "userId": 2167,
+              "activationDate": "2012-03-24T00:00:00Z",
+              "ownCallsign": "GW6OVD",
+              "qsos": 9,
+              "Callsign": "GW6OVD"
+            },
+            {
+              "id": 86974,
+              "userId": 4458,
+              "activationDate": "2012-03-24T00:00:00Z",
+              "ownCallsign": "MW0PJJ/P",
+              "qsos": 8,
+              "Callsign": "MW0PJJ"
+            },
+            {
+              "id": 87020,
+              "userId": 4493,
+              "activationDate": "2012-03-24T00:00:00Z",
+              "ownCallsign": "2W0PPL/P",
+              "qsos": 8,
+              "Callsign": "MW6AZP"
+            },
+            {
+              "id": 86195,
+              "userId": 1536,
+              "activationDate": "2012-03-15T00:00:00Z",
+              "ownCallsign": "GW0IBE/P",
+              "qsos": 13,
+              "Callsign": "G0IBE"
+            },
+            {
+              "id": 87525,
+              "userId": 116,
+              "activationDate": "2012-03-09T00:00:00Z",
+              "ownCallsign": "MW1MAJ/P",
+              "qsos": 12,
+              "Callsign": "M1MAJ"
+            },
+            {
+              "id": 87538,
+              "userId": 892,
+              "activationDate": "2012-03-09T00:00:00Z",
+              "ownCallsign": "MW3ZCB/P",
+              "qsos": 15,
+              "Callsign": "M3ZCB"
+            },
+            {
+              "id": 83007,
+              "userId": 2771,
+              "activationDate": "2012-01-07T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 6,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 83752,
+              "userId": 3192,
+              "activationDate": "2012-01-07T00:00:00Z",
+              "ownCallsign": "MW6BWA/P",
+              "qsos": 9,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 71307,
+              "userId": 729,
+              "activationDate": "2011-05-31T00:00:00Z",
+              "ownCallsign": "MW3EYP/P",
+              "qsos": 16,
+              "Callsign": "M0HGY"
+            },
+            {
+              "id": 71402,
+              "userId": 69,
+              "activationDate": "2011-05-31T00:00:00Z",
+              "ownCallsign": "MW1EYP/P",
+              "qsos": 23,
+              "Callsign": "M1EYP"
+            },
+            {
+              "id": 69466,
+              "userId": 1565,
+              "activationDate": "2011-04-29T00:00:00Z",
+              "ownCallsign": "MW0ZZA/P",
+              "qsos": 6,
+              "Callsign": "M0ZZA"
+            },
+            {
+              "id": 67432,
+              "userId": 571,
+              "activationDate": "2011-03-23T00:00:00Z",
+              "ownCallsign": "GW3TJE/P",
+              "qsos": 28,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 66013,
+              "userId": 2565,
+              "activationDate": "2011-02-26T00:00:00Z",
+              "ownCallsign": "2W0XTL",
+              "qsos": 13,
+              "Callsign": "G8XYJ"
+            },
+            {
+              "id": 66053,
+              "userId": 2005,
+              "activationDate": "2011-02-26T00:00:00Z",
+              "ownCallsign": "MW0YDH/P",
+              "qsos": 13,
+              "Callsign": "M0YDH"
+            },
+            {
+              "id": 66080,
+              "userId": 787,
+              "activationDate": "2011-02-26T00:00:00Z",
+              "ownCallsign": "MW0MYA/P",
+              "qsos": 6,
+              "Callsign": "M0MYA"
+            },
+            {
+              "id": 66470,
+              "userId": 1159,
+              "activationDate": "2011-02-26T00:00:00Z",
+              "ownCallsign": "2W0BTR/P",
+              "qsos": 9,
+              "Callsign": "2E0BTR"
+            },
+            {
+              "id": 66619,
+              "userId": 2438,
+              "activationDate": "2011-02-24T00:00:00Z",
+              "ownCallsign": "GW4WSB/P",
+              "qsos": 8,
+              "Callsign": "anon22082801"
+            },
+            {
+              "id": 66073,
+              "userId": 3222,
+              "activationDate": "2011-02-24T00:00:00Z",
+              "ownCallsign": "GW0VQW/P",
+              "qsos": 23,
+              "Callsign": "G0VQW"
+            },
+            {
+              "id": 64556,
+              "userId": 1125,
+              "activationDate": "2011-01-22T00:00:00Z",
+              "ownCallsign": "MW0ECX/P",
+              "qsos": 9,
+              "Callsign": "MW0ECX"
+            },
+            {
+              "id": 63837,
+              "userId": 3192,
+              "activationDate": "2011-01-02T00:00:00Z",
+              "ownCallsign": "MW6BWA",
+              "qsos": 4,
+              "Callsign": "M6BWA"
+            },
+            {
+              "id": 63878,
+              "userId": 2771,
+              "activationDate": "2011-01-02T00:00:00Z",
+              "ownCallsign": "MW0JLA/P",
+              "qsos": 6,
+              "Callsign": "M0JLA"
+            },
+            {
+              "id": 61784,
+              "userId": 1565,
+              "activationDate": "2010-10-24T00:00:00Z",
+              "ownCallsign": "MW0ZZA/P",
+              "qsos": 6,
+              "Callsign": "M0ZZA"
+            },
+            {
+              "id": 59783,
+              "userId": 1159,
+              "activationDate": "2010-09-05T00:00:00Z",
+              "ownCallsign": "2W0BTR/P",
+              "qsos": 14,
+              "Callsign": "2E0BTR"
+            },
+            {
+              "id": 58532,
+              "userId": 79,
+              "activationDate": "2010-08-11T00:00:00Z",
+              "ownCallsign": "MW0COP/P",
+              "qsos": 17,
+              "Callsign": "M0COP"
+            },
+            {
+              "id": 56124,
+              "userId": 571,
+              "activationDate": "2010-06-18T00:00:00Z",
+              "ownCallsign": "GW3TJE/P",
+              "qsos": 12,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 54134,
+              "userId": 968,
+              "activationDate": "2010-05-03T00:00:00Z",
+              "ownCallsign": "GW0LGS/P",
+              "qsos": 11,
+              "Callsign": "G0LGS"
+            },
+            {
+              "id": 54158,
+              "userId": 360,
+              "activationDate": "2010-05-03T00:00:00Z",
+              "ownCallsign": "2W0MCV/P",
+              "qsos": 11,
+              "Callsign": "M0XMC"
+            },
+            {
+              "id": 54241,
+              "userId": 2438,
+              "activationDate": "2010-04-25T00:00:00Z",
+              "ownCallsign": "GW4WSB/P",
+              "qsos": 36,
+              "Callsign": "anon22082801"
+            },
+            {
+              "id": 53486,
+              "userId": 1570,
+              "activationDate": "2010-04-11T00:00:00Z",
+              "ownCallsign": "GW0EWN/P",
+              "qsos": 6,
+              "Callsign": "G0EWN"
+            },
+            {
+              "id": 53299,
+              "userId": 2583,
+              "activationDate": "2010-04-04T00:00:00Z",
+              "ownCallsign": "GW4DKH/P",
+              "qsos": 6,
+              "Callsign": "G4DKH"
+            },
+            {
+              "id": 51493,
+              "userId": 771,
+              "activationDate": "2010-02-11T00:00:00Z",
+              "ownCallsign": "GW4ERP/P",
+              "qsos": 42,
+              "Callsign": "G4ERP"
+            },
+            {
+              "id": 50924,
+              "userId": 1234,
+              "activationDate": "2010-01-05T00:00:00Z",
+              "ownCallsign": "GW6WRW/P",
+              "qsos": 21,
+              "Callsign": "G6WRW"
+            },
+            {
+              "id": 46934,
+              "userId": 1159,
+              "activationDate": "2009-08-29T00:00:00Z",
+              "ownCallsign": "2W0BTR/P",
+              "qsos": 13,
+              "Callsign": "2E0BTR"
+            },
+            {
+              "id": 42940,
+              "userId": 1791,
+              "activationDate": "2009-05-06T00:00:00Z",
+              "ownCallsign": "GW4YTD/P",
+              "qsos": 5,
+              "Callsign": "G4YTD"
+            },
+            {
+              "id": 43143,
+              "userId": 711,
+              "activationDate": "2009-05-03T00:00:00Z",
+              "ownCallsign": "GW1FOA/P",
+              "qsos": 4,
+              "Callsign": "G1FOA"
+            },
+            {
+              "id": 42263,
+              "userId": 2068,
+              "activationDate": "2009-04-19T00:00:00Z",
+              "ownCallsign": "MW0GBH/P",
+              "qsos": 14,
+              "Callsign": "M0GBH"
+            },
+            {
+              "id": 41693,
+              "userId": 2098,
+              "activationDate": "2009-04-04T00:00:00Z",
+              "ownCallsign": "MW/HB9CZF/P",
+              "qsos": 63,
+              "Callsign": "HB9CZF"
+            },
+            {
+              "id": 41753,
+              "userId": 571,
+              "activationDate": "2009-04-04T00:00:00Z",
+              "ownCallsign": "GW3TJE/P",
+              "qsos": 18,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 41008,
+              "userId": 771,
+              "activationDate": "2009-03-01T00:00:00Z",
+              "ownCallsign": "GW4ERP/P",
+              "qsos": 23,
+              "Callsign": "G4ERP"
+            },
+            {
+              "id": 40429,
+              "userId": 1536,
+              "activationDate": "2009-02-08T00:00:00Z",
+              "ownCallsign": "GW0IBE/P",
+              "qsos": 12,
+              "Callsign": "G0IBE"
+            },
+            {
+              "id": 38985,
+              "userId": 1159,
+              "activationDate": "2008-12-24T00:00:00Z",
+              "ownCallsign": "MW3SFN/P",
+              "qsos": 18,
+              "Callsign": "2E0BTR"
+            },
+            {
+              "id": 30793,
+              "userId": 1678,
+              "activationDate": "2008-05-04T00:00:00Z",
+              "ownCallsign": "M3XIH",
+              "qsos": 5,
+              "Callsign": "2E0XIH"
+            },
+            {
+              "id": 30042,
+              "userId": 571,
+              "activationDate": "2008-04-10T00:00:00Z",
+              "ownCallsign": "GW3TJE/P",
+              "qsos": 27,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 27300,
+              "userId": 877,
+              "activationDate": "2008-01-12T00:00:00Z",
+              "ownCallsign": "MW0JDK/P",
+              "qsos": 10,
+              "Callsign": "M0JDK"
+            },
+            {
+              "id": 27402,
+              "userId": 752,
+              "activationDate": "2008-01-12T00:00:00Z",
+              "ownCallsign": "2W0KPO/P",
+              "qsos": 6,
+              "Callsign": "G1SJW"
+            },
+            {
+              "id": 27203,
+              "userId": 159,
+              "activationDate": "2008-01-09T00:00:00Z",
+              "ownCallsign": "GW4BVE/P",
+              "qsos": 9,
+              "Callsign": "GW4BVE"
+            },
+            {
+              "id": 27237,
+              "userId": 849,
+              "activationDate": "2008-01-09T00:00:00Z",
+              "ownCallsign": "GW3RMD/P",
+              "qsos": 11,
+              "Callsign": "G3RMD"
+            },
+            {
+              "id": 26978,
+              "userId": 771,
+              "activationDate": "2008-01-01T00:00:00Z",
+              "ownCallsign": "GW4ERP/P",
+              "qsos": 30,
+              "Callsign": "G4ERP"
+            },
+            {
+              "id": 26907,
+              "userId": 760,
+              "activationDate": "2007-12-30T00:00:00Z",
+              "ownCallsign": "GW4MD/P",
+              "qsos": 14,
+              "Callsign": "G4MD"
+            },
+            {
+              "id": 26760,
+              "userId": 1125,
+              "activationDate": "2007-12-26T00:00:00Z",
+              "ownCallsign": "MW0ECX/P",
+              "qsos": 12,
+              "Callsign": "MW0ECX"
+            },
+            {
+              "id": 19009,
+              "userId": 840,
+              "activationDate": "2007-03-25T00:00:00Z",
+              "ownCallsign": "MW0RAR/P",
+              "qsos": 14,
+              "Callsign": "M0RAR"
+            },
+            {
+              "id": 18273,
+              "userId": 571,
+              "activationDate": "2007-02-21T00:00:00Z",
+              "ownCallsign": "GW3TJE/P",
+              "qsos": 39,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 17891,
+              "userId": 854,
+              "activationDate": "2007-02-03T00:00:00Z",
+              "ownCallsign": "GW4OIG/P",
+              "qsos": 14,
+              "Callsign": "G4OIG"
+            },
+            {
+              "id": 17596,
+              "userId": 771,
+              "activationDate": "2007-01-21T00:00:00Z",
+              "ownCallsign": "GW4ERP/P",
+              "qsos": 11,
+              "Callsign": "G4ERP"
+            },
+            {
+              "id": 17608,
+              "userId": 849,
+              "activationDate": "2007-01-21T00:00:00Z",
+              "ownCallsign": "GW3RMD/P",
+              "qsos": 16,
+              "Callsign": "G3RMD"
+            },
+            {
+              "id": 16475,
+              "userId": 795,
+              "activationDate": "2006-11-06T00:00:00Z",
+              "ownCallsign": "GW7KXV/P",
+              "qsos": 18,
+              "Callsign": "G7KXV"
+            },
+            {
+              "id": 15453,
+              "userId": 571,
+              "activationDate": "2006-09-07T00:00:00Z",
+              "ownCallsign": "GW3TJE/P",
+              "qsos": 18,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 14248,
+              "userId": 787,
+              "activationDate": "2006-06-14T00:00:00Z",
+              "ownCallsign": "MW3BYA/P",
+              "qsos": 5,
+              "Callsign": "M0MYA"
+            },
+            {
+              "id": 12257,
+              "userId": 849,
+              "activationDate": "2006-04-04T00:00:00Z",
+              "ownCallsign": "GW3RMD/P",
+              "qsos": 9,
+              "Callsign": "G3RMD"
+            },
+            {
+              "id": 11525,
+              "userId": 771,
+              "activationDate": "2006-02-11T00:00:00Z",
+              "ownCallsign": "GW4ERP/P",
+              "qsos": 13,
+              "Callsign": "G4ERP"
+            },
+            {
+              "id": 11470,
+              "userId": 638,
+              "activationDate": "2006-02-05T00:00:00Z",
+              "ownCallsign": "MW0VGP/P",
+              "qsos": 10,
+              "Callsign": "G5OTH"
+            },
+            {
+              "id": 10360,
+              "userId": 571,
+              "activationDate": "2005-12-10T00:00:00Z",
+              "ownCallsign": "GW3TJE/P",
+              "qsos": 26,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 10098,
+              "userId": 410,
+              "activationDate": "2005-11-20T00:00:00Z",
+              "ownCallsign": "MW0ZZO/P",
+              "qsos": 10,
+              "Callsign": "M0ZZO"
+            },
+            {
+              "id": 8312,
+              "userId": 262,
+              "activationDate": "2005-08-05T00:00:00Z",
+              "ownCallsign": "GW0WZY/P",
+              "qsos": 12,
+              "Callsign": "G0WZY"
+            },
+            {
+              "id": 7724,
+              "userId": 571,
+              "activationDate": "2005-06-24T00:00:00Z",
+              "ownCallsign": "GW3TJE/P",
+              "qsos": 5,
+              "Callsign": "G3TJE"
+            },
+            {
+              "id": 7067,
+              "userId": 97,
+              "activationDate": "2005-05-05T00:00:00Z",
+              "ownCallsign": "MW0DFA/P",
+              "qsos": 11,
+              "Callsign": "M0DFA"
+            },
+            {
+              "id": 6799,
+              "userId": 577,
+              "activationDate": "2005-04-16T00:00:00Z",
+              "ownCallsign": "MW0OPS/P",
+              "qsos": 24,
+              "Callsign": "MW0OPS"
+            },
+            {
+              "id": 3485,
+              "userId": 97,
+              "activationDate": "2004-05-20T00:00:00Z",
+              "ownCallsign": "MW0DFA/P",
+              "qsos": 5,
+              "Callsign": "M0DFA"
+            },
+            {
+              "id": 2630,
+              "userId": 79,
+              "activationDate": "2004-02-07T00:00:00Z",
+              "ownCallsign": "MW0COP/P",
+              "qsos": 6,
+              "Callsign": "M0COP"
+            },
+            {
+              "id": 1793,
+              "userId": 57,
+              "activationDate": "2003-08-10T00:00:00Z",
+              "ownCallsign": "GW3CWI/P",
+              "qsos": 4,
+              "Callsign": "G3CWI"
+            },
+            {
+              "id": 1684,
+              "userId": 97,
+              "activationDate": "2003-05-09T00:00:00Z",
+              "ownCallsign": "MW0DFA",
+              "qsos": 6,
+              "Callsign": "M0DFA"
+            }
+          ]
         },
         "GW/SW-012": {
           "summit": {
@@ -180964,9 +182852,9 @@
             "points": 2,
             "altM": 515,
             "altFt": 1690,
-            "activationCount": 311,
-            "activationCall": "GW5OLD/P",
-            "activationDate": "2026-12-27T00:00:00Z",
+            "activationCount": 312,
+            "activationCall": "MW1TJM/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "SO 159266",
             "gridRef2": "",
             "locator": "IO81jw",
@@ -180983,6 +182871,14 @@
             "trackCount": 2
           },
           "activations": [
+            {
+              "id": 1333159,
+              "userId": 103031,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW1TJM/P",
+              "qsos": 13,
+              "Callsign": "M1TJM"
+            },
             {
               "id": 1332824,
               "userId": 94617,
@@ -186245,9 +188141,9 @@
             "points": 1,
             "altM": 472,
             "altFt": 1549,
-            "activationCount": 104,
-            "activationCall": "MW0KEC/P",
-            "activationDate": "2026-12-06T00:00:00Z",
+            "activationCount": 105,
+            "activationCall": "MW1SAW",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "ST 259978",
             "gridRef2": "",
             "locator": "IO81lq",
@@ -186264,6 +188160,14 @@
             "trackCount": 2
           },
           "activations": [
+            {
+              "id": 1333097,
+              "userId": 103786,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW1SAW",
+              "qsos": 7,
+              "Callsign": "MW1SAW"
+            },
             {
               "id": 1328064,
               "userId": 60700,
@@ -196103,9 +198007,9 @@
             "points": 1,
             "altM": 309,
             "altFt": 1014,
-            "activationCount": 164,
-            "activationCall": "MW0WML/P",
-            "activationDate": "2026-11-16T00:00:00Z",
+            "activationCount": 165,
+            "activationCall": "GW8TMV/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "ST 411943",
             "gridRef2": "",
             "locator": "IO81np",
@@ -196122,6 +198026,14 @@
             "trackCount": 1
           },
           "activations": [
+            {
+              "id": 1333154,
+              "userId": 2830,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "GW8TMV/P",
+              "qsos": 15,
+              "Callsign": "G8TMV"
+            },
             {
               "id": 1320772,
               "userId": 3504,
@@ -199566,9 +201478,9 @@
             "points": 1,
             "altM": 273,
             "altFt": 896,
-            "activationCount": 105,
-            "activationCall": "GW0OER/P",
-            "activationDate": "2026-11-29T00:00:00Z",
+            "activationCount": 106,
+            "activationCall": "MW0KEC/P",
+            "activationDate": "2026-12-28T00:00:00Z",
             "gridRef1": "ST 133850",
             "gridRef2": "",
             "locator": "IO81in",
@@ -199585,6 +201497,14 @@
             "trackCount": 3
           },
           "activations": [
+            {
+              "id": 1333092,
+              "userId": 60700,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW0KEC/P",
+              "qsos": 7,
+              "Callsign": "MW0KEC"
+            },
             {
               "id": 1327085,
               "userId": 47554,
