@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:49:34Z",
+  "generated_at": "2027-01-02T07:26:30Z",
   "association": "GW",
   "regions": {
     "MW": {
@@ -12817,7 +12817,7 @@
             "points": 2,
             "altM": 514,
             "altFt": 1685,
-            "activationCount": 507,
+            "activationCount": 508,
             "activationCall": "MW1HAX/P",
             "activationDate": "2026-12-30T00:00:00Z",
             "gridRef1": "SO 306969",
@@ -12843,6 +12843,14 @@
               "ownCallsign": "MW1HAX/P",
               "qsos": 15,
               "Callsign": "M1HAX"
+            },
+            {
+              "id": 1335695,
+              "userId": 69,
+              "activationDate": "2026-12-28T00:00:00Z",
+              "ownCallsign": "MW1EYP/P",
+              "qsos": 17,
+              "Callsign": "M1EYP"
             },
             {
               "id": 1334685,
@@ -78321,9 +78329,9 @@
             "points": 4,
             "altM": 669,
             "altFt": 2195,
-            "activationCount": 122,
-            "activationCall": "MW9OUD/P",
-            "activationDate": "2026-12-27T00:00:00Z",
+            "activationCount": 123,
+            "activationCall": "MW0PJE/P",
+            "activationDate": "2027-01-01T00:00:00Z",
             "gridRef1": "SH 871445",
             "gridRef2": "",
             "locator": "IO82dx",
@@ -78340,6 +78348,14 @@
             "trackCount": 3
           },
           "activations": [
+            {
+              "id": 1335574,
+              "userId": 50555,
+              "activationDate": "2027-01-01T00:00:00Z",
+              "ownCallsign": "MW0PJE/P",
+              "qsos": 5,
+              "Callsign": "MW0PJE"
+            },
             {
               "id": 1332894,
               "userId": 100819,
@@ -164924,7 +164940,7 @@
             "restrictionMask": false,
             "restrictionList": null,
             "tagCount": 0,
-            "trackCount": 8
+            "trackCount": 9
           },
           "activations": [
             {
@@ -176065,7 +176081,7 @@
             "points": 2,
             "altM": 596,
             "altFt": 1955,
-            "activationCount": 291,
+            "activationCount": 292,
             "activationCall": "MW0WML/P",
             "activationDate": "2026-12-30T00:00:00Z",
             "gridRef1": "SO 272187",
@@ -176099,6 +176115,14 @@
               "ownCallsign": "GW0OER/P",
               "qsos": 6,
               "Callsign": "G0OER"
+            },
+            {
+              "id": 1335691,
+              "userId": 69,
+              "activationDate": "2026-12-26T00:00:00Z",
+              "ownCallsign": "MW1EYP/P",
+              "qsos": 5,
+              "Callsign": "M1EYP"
             },
             {
               "id": 1330311,
